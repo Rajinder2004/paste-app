@@ -42,6 +42,7 @@ export const pasteSlice = createSlice({
     },
     removeFromPaste: (state, action) => {
       const pasteId = action.payload;
+      
 
       const index = state.pastes.findIndex( paste => 
         paste._id === pasteId
